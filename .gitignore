@@ -1,0 +1,21 @@
+## Build folders
+bin/
+obj/
+
+## User-specific files
+*.user
+*.suo
+*.rsuser
+
+## VS / Rider
+.vs/
+
+## Logs
+*.log
+
+## Environment files
+appsettings.Development.json
+
+## OS
+.DS_Store
+Thumbs.db
